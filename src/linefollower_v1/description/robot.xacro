@@ -1,0 +1,264 @@
+<?xml version="1.0" ?>
+<!-- Generated using onshape-to-robot -->
+<!-- Onshape https://cad.onshape.com/documents/60f4b5221dbb7ab8de8359f1/w/33a167199b03e6585a9d8a71/e/2257515023537981172d57a0 -->
+<robot  xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <link name="base_footprint"></link>
+    <joint name="chasis_joint" type="fixed">
+    <parent link="base_footprint" />
+    <child link="chasis_link" />
+    <origin xyz="0 0 0.04" rpy="0 0 ${pi/2}" />
+  </joint>
+  <!-- Link chasis -->
+  <link name="chasis_link">
+    <inertial>
+      <origin xyz="-0.00339999 0.0243022 -0.00262481" rpy="0 0 0"/>
+      <mass value="0.528066"/>
+      <inertia ixx="0.0010397" ixy="-1.33124e-11" ixz="1.04536e-10" iyy="0.000598242" iyz="4.78452e-05" izz="0.00140355"/>
+    </inertial>
+    <!-- Part chasis -->
+    <visual>
+      <origin xyz="0.0034 0.000625806 0.00503118" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="file://$(find linefollower_v1)/assets/chasis.stl"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0034 0.000625806 0.00503118" rpy="0 0 0"/>
+      <geometry>
+        <box size="0.1  0.16 0.05"/>
+      </geometry>
+      <material>
+        <ambient>0 0.356 0.329 1</ambient>
+        <diffuse>0 0.356 0.329 1</diffuse>
+    </material>
+    </collision>
+  </link>
+  <!-- Link back_axle -->
+  <link name="back_axle_link">
+    <inertial>
+      <origin xyz="0 -6.05424e-19 7.98871e-18" rpy="0 0 0"/>
+      <mass value="0.0739551"/>
+      <inertia ixx="0.000139706" ixy="0" ixz="0" iyy="0.000139706" iyz="0" izz="2.07999e-06"/>
+    </inertial>
+    <!-- Part back_axle -->
+    <visual>
+      <origin xyz="0 0 0" rpy="${pi/2} -0 0"/>
+      <geometry>
+        <mesh filename="file://$(find linefollower_v1)/assets/back_axle.stl"/>
+      </geometry>
+      <material name="back_axle_material">
+      <ambient>0.647059 0.647059 0.647059 1</ambient>
+      <diffuse>0.647059 0.647059 0.647059 1</diffuse>
+      <specular>0.0 0.0 0.0 1</specular>
+      <emissive>0.0 0.0 0.0 1</emissive>
+    </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 -0 0"/>
+      <geometry>
+          <cylinder radius="0.0075" length="0.15" />        
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link back_left_wheel -->
+  <link name="back_left_wheel_link">
+    <inertial>
+      <origin xyz="1.14576e-08 2.63656e-07 -0.01" rpy="0 0 0"/>
+      <mass value="0.0265716"/>
+      <inertia ixx="3.40326e-06" ixy="3.29114e-11" ixz="8.54409e-13" iyy="3.40286e-06" iyz="2.00459e-13" izz="5.13829e-06"/>
+    </inertial>
+    <!-- Part back_left_wheel -->
+    <visual>
+      <origin xyz="2.52808e-08 3.53865e-08 -0.075" rpy="${pi/2} -0 0"/>
+      <geometry>
+        <mesh filename="file://$(find linefollower_v1)/assets/back_left_wheel.stl"/>
+      </geometry>
+      <material name="back_left_wheel_material">
+      <ambient>0.615686 0.811765 0.929412 1</ambient>
+      <diffuse>0.615686 0.811765 0.929412 1</diffuse>
+      <specular>0.0 0.0 0.0 1</specular>
+      <emissive>0.0 0.0 0.0 1</emissive>
+    </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 -0 0"/>
+      <geometry>
+        <sphere radius="0.02"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from back_axle to back_left_wheel -->
+
+  
+  <!-- Link back_right_wheel -->
+  <link name="back_right_wheel_link">
+    <inertial>
+      <origin xyz="1.03103e-07 2.41048e-07 -0.00999999" rpy="0 0 0"/>
+      <mass value="0.0265716"/>
+      <inertia ixx="3.40327e-06" ixy="-3.29114e-11" ixz="2.8452e-12" iyy="3.40285e-06" iyz="-2.00458e-13" izz="5.1383e-06"/>
+    </inertial>
+    <!-- Part back_right_wheel -->
+    <visual>
+      <origin xyz="8.92796e-08 8.89629e-09 0.055" rpy="${pi/2} -0 0"/>
+      <geometry>
+        <mesh filename="file://$(find linefollower_v1)/assets/back_right_wheel.stl"/>
+      </geometry>
+      <material name="back_right_wheel_material">
+      <ambient>0.615686 0.811765 0.929412 1</ambient>
+      <diffuse>0.615686 0.811765 0.929412 1</diffuse>
+      <specular>0.0 0.0 0.0 1</specular>
+      <emissive>0.0 0.0 0.0 1</emissive>
+    </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <sphere radius="0.02"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from back_axle to back_right_wheel -->
+  <!-- <joint name="back_axle_back_right_wheel_joint" type="fixed">
+    <origin xyz="0 0 -0.075" rpy="${pi} -0 ${-pi/2}"/>
+    <parent link="back_axle_link"/>
+    <child link="back_right_wheel_link"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10"/>
+  </joint> -->
+  <!-- Joint from chasis to back_axle -->
+
+  <!-- Link front_axle -->
+  <link name="front_axle_link">
+    <inertial>
+      <origin xyz="1.02456e-08 3.49089e-09 0.00455146" rpy="0 0 0"/>
+      <mass value="0.0108488"/>
+      <inertia ixx="2.38072e-06" ixy="-2.54363e-12" ixz="-7.59923e-12" iyy="2.56038e-06" iyz="-1.038e-12" izz="2.93202e-07"/>
+    </inertial>
+    <!-- Part front_axle -->
+    <visual>
+      <origin xyz="0 0 0.03" rpy="${pi} -0 0"/>
+      <geometry>
+        <mesh filename="file://$(find linefollower_v1)/assets/front_axle.stl"/>
+      </geometry>
+       <material name="front_axle_material">
+      <ambient>0.615686 0.811765 0.929412 1</ambient>
+      <diffuse>0.615686 0.811765 0.929412 1</diffuse>
+      <specular>0.0 0.0 0.0 1</specular>
+      <emissive>0.0 0.0 0.0 1</emissive>
+    </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="${pi} -0 0"/>
+      <geometry>
+        <cylinder length="0.05" radius="0.005"/>
+      </geometry>
+    </collision>
+  </link>
+  <!-- Link front_wheel -->
+  <link name="front_wheel_link">
+    <inertial>
+      <origin xyz="8.6652e-09 1.77523e-07 1.08625e-08" rpy="0 0 0"/>
+      <mass value="0.00722701"/>
+      <inertia ixx="4.40363e-07" ixy="-4.93557e-12" ixz="2.81281e-13" iyy="4.40301e-07" iyz="-2.40339e-14" izz="7.70197e-07"/>
+    </inertial>
+    <!-- Part front_wheel -->
+    <visual>
+      <origin xyz="0 0 0" rpy="${pi/2} -0 0"/>
+      <geometry>
+        <mesh filename="file://$(find linefollower_v1)/assets/front_wheel.stl"/>
+      </geometry>
+      <material name="front_wheel_material">
+      <ambient>0.615686 0.811765 0.929412 1</ambient>
+      <diffuse>0.615686 0.811765 0.929412 1</diffuse>
+    </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="${pi/2} -0 0"/>
+      <geometry>
+        <sphere radius="0.015"/>  
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from front_axle to front_wheel -->
+  <joint name="front_axle_front_wheel_joint" type="continuous">
+    <origin xyz="1.73472e-18 0 0.04" rpy="${-pi} ${pi/2} 0"/>
+    <parent link="front_axle_link"/>
+    <child link="front_wheel_link"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10"/>
+  </joint>
+  <!-- Link head -->
+  <link name="head_link">
+    <inertial>
+      <origin xyz="-1.93664e-18 0.000102663 -0.0075" rpy="0 0 0"/>
+      <mass value="0.0196818"/>
+      <inertia ixx="5.92624e-07" ixy="0" ixz="0" iyy="2.7845e-06" iyz="0" izz="2.68252e-06"/>
+    </inertial>
+    <!-- Part head -->
+    <visual>
+      <origin xyz="-2.1684e-18 0 -0.0075" rpy="${pi} -0 0"/>
+      <geometry>
+        <mesh filename="file://$(find linefollower_v1)/assets/head.stl"/>
+      </geometry>
+      <material name="head_link_material">
+      <ambient>0.615686 0.811765 0.929412 1</ambient>
+      <diffuse>0.615686 0.811765 0.929412 1</diffuse>
+    </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="${pi/2} -0 0"/>
+      <geometry>
+        <sphere radius="0.015"/>  
+      </geometry>
+    </collision>
+  </link>
+  <!-- Joint from front_axle to head -->
+  <joint name="front_axle_head_joint" type="fixed">
+    <origin xyz="0 0 -0.02" rpy="0 0 0"/>
+    <parent link="front_axle_link"/>
+    <child link="head_link"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10"/>
+  </joint>
+  <!-- Joint from chasis to front_axle -->
+  <joint name="chasis_front_axle_joint" type="revolute">
+    <origin xyz="0.0034 -0.0443742 0.0249688" rpy="${pi} -0 0"/>
+    <parent link="chasis_link"/>
+    <child link="front_axle_link"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10" lower="${-pi}" upper="${pi}"/>
+  </joint>
+
+  <link name="camera_link"></link>
+
+  <joint name="head_camera_joint" type="fixed">
+    <parent link="head_link"/>
+    <child link="camera_link"/>
+    <origin xyz="0 0 0" rpy="${pi} 0 ${pi/2}"/>
+  </joint>
+
+  <joint name="back_axle_back_left_wheel_joint" type="continuous">
+    <origin xyz="0 0 0.075" rpy="0 -0 ${pi/2}"/>
+    <parent link="back_axle_link"/>
+    <child link="back_left_wheel_link"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10"/>
+    <dynamics damping="0.1"/>
+  </joint>
+
+  <joint name="back_axle_back_right_wheel_joint" type="continuous">
+    <origin xyz="0 0 -0.075" rpy="${pi} -0 ${-pi/2}"/>
+    <parent link="back_axle_link"/>
+    <child link="back_right_wheel_link"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10"/>
+    <dynamics damping="0.1"/>
+  </joint>
+    <joint name="chasis_back_axle_joint" type="continuous">
+    <origin xyz="+0.0034 0.0481258 -0.0100312" rpy="-0 ${-pi/2} 0"/>
+    <parent link="chasis_link"/>
+    <child link="back_axle_link"/>
+    <axis xyz="0 0 1"/>
+    <limit effort="10" velocity="10"/>
+  </joint>
+</robot>

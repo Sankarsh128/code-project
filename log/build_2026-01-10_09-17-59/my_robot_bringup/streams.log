@@ -1,0 +1,68 @@
+[0.048s] Invoking command in '/home/sankarsh/my_robot_ws/build/my_robot_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/sankarsh/my_robot_ws/src/my_robot_bringup -DCMAKE_INSTALL_PREFIX=/home/sankarsh/my_robot_ws/install/my_robot_bringup
+[0.274s] -- The C compiler identification is GNU 13.3.0
+[0.909s] -- The CXX compiler identification is GNU 13.3.0
+[1.284s] -- Detecting C compiler ABI info
+[1.472s] -- Detecting C compiler ABI info - done
+[1.481s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.484s] -- Detecting C compile features
+[1.484s] -- Detecting C compile features - done
+[1.530s] -- Detecting CXX compiler ABI info
+[1.822s] -- Detecting CXX compiler ABI info - done
+[1.833s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.833s] -- Detecting CXX compile features
+[1.833s] -- Detecting CXX compile features - done
+[1.853s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.018s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.183s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.321s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.322s] -- Configured 'flake8' exclude dirs and/or files: 
+[2.322s] -- Added test 'lint_cmake' to check CMake code style
+[2.326s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.330s] -- Added test 'xmllint' to check XML markup files
+[2.333s] -- Configuring done (2.3s)
+[2.336s] -- Generating done (0.0s)
+[2.338s] -- Build files have been written to: /home/sankarsh/my_robot_ws/build/my_robot_bringup
+[2.343s] Invoked command in '/home/sankarsh/my_robot_ws/build/my_robot_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/sankarsh/my_robot_ws/src/my_robot_bringup -DCMAKE_INSTALL_PREFIX=/home/sankarsh/my_robot_ws/install/my_robot_bringup
+[2.345s] Invoking command in '/home/sankarsh/my_robot_ws/build/my_robot_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/sankarsh/my_robot_ws/build/my_robot_bringup -- -j12 -l12
+[2.385s] Invoked command in '/home/sankarsh/my_robot_ws/build/my_robot_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/sankarsh/my_robot_ws/build/my_robot_bringup -- -j12 -l12
+[2.386s] Invoking command in '/home/sankarsh/my_robot_ws/build/my_robot_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/sankarsh/my_robot_ws/build/my_robot_bringup
+[2.395s] -- Install configuration: ""
+[2.395s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch
+[2.395s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch/log
+[2.396s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch/log/build_2026-01-10_09-17-48
+[2.396s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch/log/build_2026-01-10_09-17-48/logger_all.log
+[2.396s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch/log/build_2026-01-10_09-17-48/events.log
+[2.396s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch/log/latest_build
+[2.396s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch/log/COLCON_IGNORE
+[2.396s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch/log/latest
+[2.397s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch/my_robot.launch.xml
+[2.397s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch/build
+[2.397s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch/build/COLCON_IGNORE
+[2.397s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch/build/.built_by
+[2.397s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch/install
+[2.398s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch/install/.colcon_install_layout
+[2.398s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch/install/setup.zsh
+[2.398s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch/install/_local_setup_util_sh.py
+[2.398s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch/install/setup.sh
+[2.398s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch/install/local_setup.zsh
+[2.399s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch/install/setup.bash
+[2.399s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch/install/local_setup.sh
+[2.399s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch/install/COLCON_IGNORE
+[2.399s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///launch/install/local_setup.bash
+[2.399s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share///config
+[2.400s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share/ament_index/resource_index/package_run_dependencies/my_robot_bringup
+[2.400s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share/ament_index/resource_index/parent_prefix_path/my_robot_bringup
+[2.401s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share/my_robot_bringup/environment/ament_prefix_path.sh
+[2.401s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share/my_robot_bringup/environment/ament_prefix_path.dsv
+[2.401s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share/my_robot_bringup/environment/path.sh
+[2.401s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share/my_robot_bringup/environment/path.dsv
+[2.401s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share/my_robot_bringup/local_setup.bash
+[2.401s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share/my_robot_bringup/local_setup.sh
+[2.401s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share/my_robot_bringup/local_setup.zsh
+[2.402s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share/my_robot_bringup/local_setup.dsv
+[2.402s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share/my_robot_bringup/package.dsv
+[2.402s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share/ament_index/resource_index/packages/my_robot_bringup
+[2.402s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share/my_robot_bringup/cmake/my_robot_bringupConfig.cmake
+[2.403s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share/my_robot_bringup/cmake/my_robot_bringupConfig-version.cmake
+[2.403s] -- Installing: /home/sankarsh/my_robot_ws/install/my_robot_bringup/share/my_robot_bringup/package.xml
+[2.405s] Invoked command in '/home/sankarsh/my_robot_ws/build/my_robot_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/sankarsh/my_robot_ws/build/my_robot_bringup

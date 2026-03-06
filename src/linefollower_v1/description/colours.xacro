@@ -1,0 +1,65 @@
+<?xml version="1.0" ?>
+<robot  xmlns:xacro="http://www.ros.org/wiki/xacro">
+<gazebo reference="chasis_link">
+    <material name="chasis_material">
+      <ambient>0.615686 0.811765 0.929412 1</ambient>
+      <diffuse>0.615686 0.811765 0.929412 1</diffuse>
+      <specular>0.0 0.0 0.0 1</specular>
+      <emissive>0.0 0.0 0.0 1</emissive>
+    </material>
+  </gazebo>
+
+  <gazebo reference="back_axle_link">
+    <material name="back_axle_material">
+      <ambient>0.647059 0.647059 0.647059 1</ambient>
+      <diffuse>0.647059 0.647059 0.647059 1</diffuse>
+      <specular>0.0 0.0 0.0 1</specular>
+      <emissive>0.0 0.0 0.0 1</emissive>
+    </material>
+  </gazebo>
+
+  <gazebo reference="back_left_wheel_link">
+    <material name="back_left_wheel_material">
+      <ambient>0.615686 0.811765 0.929412 1</ambient>
+      <diffuse>0.615686 0.811765 0.929412 1</diffuse>
+      <specular>0.0 0.0 0.0 1</specular>
+      <emissive>0.0 0.0 0.0 1</emissive>
+    </material>
+  </gazebo>
+
+  <gazebo reference="back_right_wheel_link">
+    <material name="back_right_wheel_material">
+      <ambient>0.615686 0.811765 0.929412 1</ambient>
+      <diffuse>0.615686 0.811765 0.929412 1</diffuse>
+      <specular>0.0 0.0 0.0 1</specular>
+      <emissive>0.0 0.0 0.0 1</emissive>
+    </material>
+  </gazebo>
+
+  <gazebo reference="front_axle_link">
+    <material name="front_axle_material">
+      <ambient>0.615686 0.811765 0.929412 1</ambient>
+      <diffuse>0.615686 0.811765 0.929412 1</diffuse>
+      <specular>0.0 0.0 0.0 1</specular>
+      <emissive>0.0 0.0 0.0 1</emissive>
+    </material>
+  </gazebo>
+
+  <gazebo reference="front_wheel_link">
+    <material name="front_wheel_material">
+      <ambient>0.615686 0.811765 0.929412 1</ambient>
+      <diffuse>0.615686 0.811765 0.929412 1</diffuse>
+      <specular>0.0 0.0 0.0 1</specular>
+      <emissive>0.0 0.0 0.0 1</emissive>
+    </material>
+  </gazebo>
+
+  <gazebo reference="head_link">
+    <material name="head_link_material">
+      <ambient>0.615686 0.811765 0.929412 1</ambient>
+      <diffuse>0.615686 0.811765 0.929412 1</diffuse>
+      <specular>0.0 0.0 0.0 1</specular>
+      <emissive>0.0 0.0 0.0 1</emissive>
+    </material>
+  </gazebo>
+</robot>

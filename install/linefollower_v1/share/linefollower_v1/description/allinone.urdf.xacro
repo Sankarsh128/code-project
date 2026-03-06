@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<robot name="linefollower_robot"  xmlns:xacro="http://www.ros.org/wiki/xacro">
+    <xacro:include filename="$(find linefollower_v1)/description/robot.xacro" />
+    <xacro:include filename="$(find linefollower_v1)/description/camera.xacro" />
+    <xacro:include filename="$(find linefollower_v1)/description/ros2_control.xacro" />
+    <!-- <xacro:include filename="$(find linefollower_v1)/description/colours.xacro" /> -->
+
+    <gazebo>
+        <plugin
+        filename="gz-sim-joint-state-publisher-system"
+        name="gz::sim::systems::JointStatePublisher">
+        </plugin>
+    </gazebo>
+</robot>

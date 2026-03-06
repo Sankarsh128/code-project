@@ -1,0 +1,18 @@
+controller_manager:
+  -ros_parameters:
+    update rate: 30 #hz
+    use_sim_time: true
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+joint_trajectory_controller:
+  ros__parameters:
+    type: joint_trajectory_controller/JointTrajectoryController
+    joints:
+      - chasis_back_axle_joint
+    command_interfaces:
+      - velocity
+    state_interfaces:
+      - position
+      - velocity

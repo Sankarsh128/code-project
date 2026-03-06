@@ -1,0 +1,87 @@
+[1.207s] Invoking command in '/home/sankarsh/my_robot_ws/src/linefollower_v1': PYTHONPATH=/home/sankarsh/my_robot_ws/build/linefollower_v1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sankarsh/my_robot_ws/install/linefollower_v1/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/linefollower_v1 build --build-base /home/sankarsh/my_robot_ws/build/linefollower_v1/build install --record /home/sankarsh/my_robot_ws/build/linefollower_v1/install.log --single-version-externally-managed install_data
+[1.452s] running egg_info
+[1.453s] creating ../../build/linefollower_v1/linefollower_v1.egg-info
+[1.467s] writing ../../build/linefollower_v1/linefollower_v1.egg-info/PKG-INFO
+[1.467s] writing dependency_links to ../../build/linefollower_v1/linefollower_v1.egg-info/dependency_links.txt
+[1.467s] writing entry points to ../../build/linefollower_v1/linefollower_v1.egg-info/entry_points.txt
+[1.467s] writing requirements to ../../build/linefollower_v1/linefollower_v1.egg-info/requires.txt
+[1.467s] writing top-level names to ../../build/linefollower_v1/linefollower_v1.egg-info/top_level.txt
+[1.467s] writing manifest file '../../build/linefollower_v1/linefollower_v1.egg-info/SOURCES.txt'
+[1.498s] reading manifest file '../../build/linefollower_v1/linefollower_v1.egg-info/SOURCES.txt'
+[1.499s] writing manifest file '../../build/linefollower_v1/linefollower_v1.egg-info/SOURCES.txt'
+[1.499s] running build
+[1.499s] running build_py
+[1.499s] creating /home/sankarsh/my_robot_ws/build/linefollower_v1/build
+[1.499s] creating /home/sankarsh/my_robot_ws/build/linefollower_v1/build/lib
+[1.500s] creating /home/sankarsh/my_robot_ws/build/linefollower_v1/build/lib/linefollower_v1
+[1.500s] copying linefollower_v1/__init__.py -> /home/sankarsh/my_robot_ws/build/linefollower_v1/build/lib/linefollower_v1
+[1.500s] copying linefollower_v1/image_analyser.py -> /home/sankarsh/my_robot_ws/build/linefollower_v1/build/lib/linefollower_v1
+[1.500s] running install
+[1.506s] running install_lib
+[1.528s] creating /home/sankarsh/my_robot_ws/install/linefollower_v1/lib/python3.12/site-packages/linefollower_v1
+[1.528s] copying /home/sankarsh/my_robot_ws/build/linefollower_v1/build/lib/linefollower_v1/__init__.py -> /home/sankarsh/my_robot_ws/install/linefollower_v1/lib/python3.12/site-packages/linefollower_v1
+[1.528s] copying /home/sankarsh/my_robot_ws/build/linefollower_v1/build/lib/linefollower_v1/image_analyser.py -> /home/sankarsh/my_robot_ws/install/linefollower_v1/lib/python3.12/site-packages/linefollower_v1
+[1.529s] byte-compiling /home/sankarsh/my_robot_ws/install/linefollower_v1/lib/python3.12/site-packages/linefollower_v1/__init__.py to __init__.cpython-312.pyc
+[1.530s] byte-compiling /home/sankarsh/my_robot_ws/install/linefollower_v1/lib/python3.12/site-packages/linefollower_v1/image_analyser.py to image_analyser.cpython-312.pyc
+[1.531s] running install_data
+[1.532s] creating /home/sankarsh/my_robot_ws/install/linefollower_v1/share/ament_index
+[1.532s] creating /home/sankarsh/my_robot_ws/install/linefollower_v1/share/ament_index/resource_index
+[1.532s] creating /home/sankarsh/my_robot_ws/install/linefollower_v1/share/ament_index/resource_index/packages
+[1.533s] copying resource/linefollower_v1 -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/ament_index/resource_index/packages
+[1.533s] copying package.xml -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1
+[1.533s] creating /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/launch
+[1.534s] copying launch/display.launch.py -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/launch
+[1.534s] copying launch/rviz2.launch.py -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/launch
+[1.534s] creating /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/description
+[1.534s] copying description/ros2_control.xacro -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/description
+[1.536s] copying description/camera.xacro -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/description
+[1.537s] copying description/allinone.urdf.xacro -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/description
+[1.537s] copying description/robot.xacro -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/description
+[1.538s] copying description/colours.xacro -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/description
+[1.538s] creating /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.539s] copying description/assets/back_left_wheel.stl:Zone.Identifier -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.539s] copying description/assets/front_wheel.part:Zone.Identifier -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.540s] copying description/assets/front_wheel.part -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.540s] copying description/assets/front_axle.stl -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.541s] copying description/assets/head.stl -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.542s] copying description/assets/back_right_wheel.stl:Zone.Identifier -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.543s] copying description/assets/back_left_wheel.part -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.543s] copying description/assets/back_left_wheel.stl -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.545s] copying description/assets/head.part:Zone.Identifier -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.546s] copying description/assets/head.part -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.546s] copying description/assets/chasis.stl:Zone.Identifier -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.547s] copying description/assets/head.stl:Zone.Identifier -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.547s] copying description/assets/front_wheel.stl:Zone.Identifier -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.548s] copying description/assets/chasis.part:Zone.Identifier -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.548s] copying description/assets/back_axle.part -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.549s] copying description/assets/chasis.part -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.549s] copying description/assets/back_axle.stl:Zone.Identifier -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.550s] copying description/assets/back_left_wheel.part:Zone.Identifier -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.551s] copying description/assets/back_right_wheel.part -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.551s] copying description/assets/front_axle.part:Zone.Identifier -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.552s] copying description/assets/front_wheel.stl -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.554s] copying description/assets/back_right_wheel.stl -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.555s] copying description/assets/front_axle.stl:Zone.Identifier -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.556s] copying description/assets/chasis.stl -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.559s] copying description/assets/front_axle.part -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.559s] copying description/assets/back_right_wheel.part:Zone.Identifier -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.560s] copying description/assets/back_axle.stl -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.560s] copying description/assets/back_axle.part:Zone.Identifier -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/assets
+[1.561s] creating /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/config
+[1.561s] copying config/gazebo_bridge.yaml:Zone.Identifier -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/config
+[1.562s] copying config/my_controller.yaml:Zone.Identifier -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/config
+[1.562s] copying config/gazebo_bridge.yaml -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/config
+[1.562s] copying config/my_controller.yaml -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/config
+[1.563s] creating /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/worlds
+[1.563s] copying worlds/grading_world.sdf:Zone.Identifier -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/worlds
+[1.564s] copying worlds/sample.sdf -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/worlds
+[1.564s] copying worlds/sample.sdf:Zone.Identifier -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/worlds
+[1.565s] copying worlds/line.sdf:Zone.Identifier -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/worlds
+[1.565s] copying worlds/grading_world.sdf -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/worlds
+[1.566s] copying worlds/line.sdf -> /home/sankarsh/my_robot_ws/install/linefollower_v1/share/linefollower_v1/worlds
+[1.566s] running install_egg_info
+[1.586s] Copying ../../build/linefollower_v1/linefollower_v1.egg-info to /home/sankarsh/my_robot_ws/install/linefollower_v1/lib/python3.12/site-packages/linefollower_v1-0.0.0-py3.12.egg-info
+[1.587s] running install_scripts
+[1.705s] Installing image_analyser script to /home/sankarsh/my_robot_ws/install/linefollower_v1/lib/linefollower_v1
+[1.706s] writing list of installed files to '/home/sankarsh/my_robot_ws/build/linefollower_v1/install.log'
+[1.739s] Invoked command in '/home/sankarsh/my_robot_ws/src/linefollower_v1' returned '0': PYTHONPATH=/home/sankarsh/my_robot_ws/build/linefollower_v1/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sankarsh/my_robot_ws/install/linefollower_v1/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/linefollower_v1 build --build-base /home/sankarsh/my_robot_ws/build/linefollower_v1/build install --record /home/sankarsh/my_robot_ws/build/linefollower_v1/install.log --single-version-externally-managed install_data

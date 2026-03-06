@@ -1,0 +1,2 @@
+[console_scripts]
+image_analyser = linefollower_v1.image_analyser:main
